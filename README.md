@@ -1,9 +1,4 @@
----
 
-### 2. For `Notes-App` (GoodNotes)[cite: 17]
-*(Repo khol kar `README.md` ke pencil icon par paste karein)*
-
-```markdown
 # 📝 GoodNotes — Full-Stack Notes Management App
 
 A persistent full-stack notes management application built with React, Redux Toolkit, Node.js, Express, and MongoDB for organizing, pinning, and searching personal notes.
